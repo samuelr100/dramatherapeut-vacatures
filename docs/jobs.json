@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T19:20:22.955Z",
+ "updatedAt": "2026-12-02T02:42:32.858Z",
  "sources": [
   {
    "name": "Altrecht",
@@ -21,8 +21,8 @@
   },
   {
    "name": "GGZ Vacatures",
-   "candidates": 8,
-   "jobs": 8,
+   "candidates": 9,
+   "jobs": 9,
    "error": null
   },
   {
@@ -39,9 +39,9 @@
   },
   {
    "name": "Kind & meer",
-   "candidates": 0,
-   "jobs": 0,
-   "error": "fetch failed"
+   "candidates": 1,
+   "jobs": 1,
+   "error": null
   },
   {
    "name": "YOEP",
@@ -69,8 +69,8 @@
   },
   {
    "name": "Accare",
-   "candidates": 0,
-   "jobs": 0,
+   "candidates": 1,
+   "jobs": 1,
    "error": null
   },
   {
@@ -81,12 +81,32 @@
   },
   {
    "name": "Zorgselect",
-   "candidates": 14,
+   "candidates": 13,
    "jobs": 0,
    "error": null
   }
  ],
  "jobs": [
+  {
+   "id": "https://ggzvacatures.nl/vacature/vaktherapeut-beeldend-of-drama-2/",
+   "url": "https://ggzvacatures.nl/vacature/vaktherapeut-beeldend-of-drama-2/",
+   "title": "Vaktherapeut (Beeldend of Drama)",
+   "employer": "iHub",
+   "source": "GGZ Vacatures",
+   "role": "core",
+   "place": "Nieuwegein",
+   "distanceKm": 7,
+   "hours": null,
+   "deadline": "2027-01-31",
+   "audience": "kinderen",
+   "workplace": "jeugd-ggz",
+   "contract": "onbekend",
+   "score": 100,
+   "active": true,
+   "firstSeen": "2026-12-02T02:42:32.858Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
+   "duplicate": false
+  },
   {
    "id": "https://therapiepraktijkzijn.nl/vacatures/vacature-vaktherapeut/",
    "url": "https://therapiepraktijkzijn.nl/vacatures/vacature-vaktherapeut/",
@@ -106,7 +126,7 @@
    "score": 95,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -130,7 +150,7 @@
    "score": 90,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-11-29T15:38:09.906Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -193,7 +213,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -216,7 +236,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -262,7 +282,7 @@
    "score": 65,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -307,7 +327,7 @@
    "score": 60,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -331,7 +351,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -354,7 +374,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -377,7 +397,7 @@
    "score": 50,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -445,7 +465,7 @@
    "score": 45,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "distanceKm": null,
    "duplicate": false
   },
@@ -469,7 +489,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -492,7 +512,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -515,7 +535,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -538,7 +558,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -626,7 +646,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -649,7 +669,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "distanceKm": 16,
    "duplicate": false
   },
@@ -719,7 +739,7 @@
    "score": 30,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": true
   },
   {
@@ -741,7 +761,7 @@
    "score": 30,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -769,6 +789,29 @@
    "duplicate": false
   },
   {
+   "id": "https://www.accare.nl/laat-kinderen-en-jongeren-weer-opbloeien/vacature-overzicht/vaktherapeut-psychomotorische-therapie-pmt",
+   "url": "https://www.accare.nl/laat-kinderen-en-jongeren-weer-opbloeien/vacature-overzicht/vaktherapeut-psychomotorische-therapie-pmt",
+   "title": "Vaktherapeut psychomotorische therapie (PMT)",
+   "employer": "Accare",
+   "source": "Accare",
+   "role": "related",
+   "place": "Drachten",
+   "distanceKm": 131,
+   "hours": {
+    "min": 8,
+    "max": 12
+   },
+   "deadline": null,
+   "audience": "kinderen",
+   "workplace": "jeugdzorg",
+   "contract": "onbekend",
+   "score": 25,
+   "active": true,
+   "firstSeen": "2026-12-02T02:42:32.858Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
+   "duplicate": false
+  },
+  {
    "id": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt/",
    "url": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt/",
    "title": "Senior Vaktherapeut PMT",
@@ -788,7 +831,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-11-12T15:19:44.860Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -811,7 +854,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -857,7 +900,7 @@
    "score": 5,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -903,7 +946,7 @@
    "score": 0,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -926,7 +969,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   },
   {
@@ -949,7 +992,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-11-30T19:20:22.955Z",
+   "lastSeen": "2026-12-02T02:42:32.858Z",
    "duplicate": false
   }
  ]
