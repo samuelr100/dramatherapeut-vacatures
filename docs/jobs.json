@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T07:31:35.956Z",
+ "updatedAt": "2026-12-04T14:55:08.779Z",
  "sources": [
   {
    "name": "Altrecht",
@@ -9,8 +9,8 @@
   },
   {
    "name": "Eemhart",
-   "candidates": 0,
-   "jobs": 0,
+   "candidates": 1,
+   "jobs": 1,
    "error": null
   },
   {
@@ -81,7 +81,7 @@
   },
   {
    "name": "Zorgselect",
-   "candidates": 14,
+   "candidates": 13,
    "jobs": 0,
    "error": null
   }
@@ -104,7 +104,7 @@
    "score": 100,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -126,7 +126,7 @@
    "score": 95,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -150,30 +150,7 @@
    "score": 90,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
-   "duplicate": false
-  },
-  {
-   "id": "https://ggzvacatures.nl/vacature/oh-my-mood-utrecht-286-vaktherapeut/",
-   "url": "https://ggzvacatures.nl/vacature/oh-my-mood-utrecht-286-vaktherapeut/",
-   "title": "Vaktherapeut",
-   "employer": "Oh My Mood",
-   "source": "GGZ Vacatures",
-   "role": "core",
-   "place": "Utrecht",
-   "hours": {
-    "min": 24,
-    "max": 36
-   },
-   "deadline": "2027-01-24",
-   "audience": "onbekend",
-   "workplace": "overig",
-   "contract": "onbekend",
-   "score": 75,
-   "active": false,
-   "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-11-04T14:38:24.144Z",
-   "distanceKm": 1,
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -213,7 +190,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -236,7 +213,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -282,7 +259,7 @@
    "score": 65,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -327,7 +304,7 @@
    "score": 60,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -351,7 +328,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -374,7 +351,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -397,7 +374,7 @@
    "score": 50,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -465,7 +442,7 @@
    "score": 45,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "distanceKm": null,
    "duplicate": false
   },
@@ -489,7 +466,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -512,7 +489,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -535,7 +512,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -558,7 +535,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -646,7 +623,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -669,7 +646,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "distanceKm": 16,
    "duplicate": false
   },
@@ -739,7 +716,7 @@
    "score": 30,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": true
   },
   {
@@ -761,7 +738,7 @@
    "score": 30,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -808,7 +785,30 @@
    "score": 25,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
+   "duplicate": false
+  },
+  {
+   "id": "https://www.werkenbijeemhart.nl/vacatures/persoonlijk-begeleider-hermes-huis-2",
+   "url": "https://www.werkenbijeemhart.nl/vacatures/persoonlijk-begeleider-hermes-huis-2",
+   "title": "Coördinerend Begeleider Jeugd Hermes Huis",
+   "employer": "Werken bij Eemhart",
+   "source": "Eemhart",
+   "role": "related",
+   "place": null,
+   "distanceKm": null,
+   "hours": {
+    "min": 32,
+    "max": 36
+   },
+   "deadline": null,
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 15,
+   "active": true,
+   "firstSeen": "2026-12-04T14:55:08.779Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -831,7 +831,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-11-12T15:19:44.860Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -854,7 +854,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -900,7 +900,7 @@
    "score": 5,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -946,7 +946,7 @@
    "score": 0,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -969,7 +969,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   },
   {
@@ -992,7 +992,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-03T07:31:35.956Z",
+   "lastSeen": "2026-12-04T14:55:08.779Z",
    "duplicate": false
   }
  ]
