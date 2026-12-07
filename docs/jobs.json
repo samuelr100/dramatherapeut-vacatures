@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T15:43:07.238Z",
+ "updatedAt": "2026-12-07T19:42:39.431Z",
  "sources": [
   {
    "name": "Altrecht",
@@ -51,8 +51,8 @@
   },
   {
    "name": "FamilySupporters",
-   "candidates": 1,
-   "jobs": 1,
+   "candidates": 2,
+   "jobs": 2,
    "error": null
   },
   {
@@ -81,7 +81,7 @@
   },
   {
    "name": "Zorgselect",
-   "candidates": 13,
+   "candidates": 16,
    "jobs": 0,
    "error": null
   }
@@ -104,7 +104,7 @@
    "score": 100,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -126,7 +126,7 @@
    "score": 95,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -190,7 +190,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -213,7 +213,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -259,7 +259,7 @@
    "score": 65,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -304,7 +304,7 @@
    "score": 60,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -328,7 +328,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -351,7 +351,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -374,7 +374,7 @@
    "score": 50,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -442,7 +442,7 @@
    "score": 45,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "distanceKm": null,
    "duplicate": false
   },
@@ -466,7 +466,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -489,7 +489,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -512,7 +512,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -535,7 +535,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -623,7 +623,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -646,7 +646,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "distanceKm": 16,
    "duplicate": false
   },
@@ -693,7 +693,7 @@
    "score": 30,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": true
   },
   {
@@ -715,7 +715,7 @@
    "score": 30,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -762,7 +762,7 @@
    "score": 25,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -785,7 +785,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-12-04T14:55:08.779Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -808,7 +808,27 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-11-12T15:19:44.860Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
+   "duplicate": false
+  },
+  {
+   "id": "https://familysupporters.nl/vacature/psychomotorisch-therapeut-apeldoorn/",
+   "url": "https://familysupporters.nl/vacature/psychomotorisch-therapeut-apeldoorn/",
+   "title": "Psychomotorisch therapeut | Apeldoorn",
+   "employer": "FamilySupporters",
+   "source": "FamilySupporters",
+   "role": "related",
+   "place": "Apeldoorn",
+   "distanceKm": 60,
+   "hours": null,
+   "deadline": null,
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 10,
+   "active": true,
+   "firstSeen": "2026-12-07T19:42:39.431Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -831,7 +851,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -877,7 +897,7 @@
    "score": 5,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -923,7 +943,7 @@
    "score": 0,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -946,7 +966,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   },
   {
@@ -969,7 +989,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-06T15:43:07.238Z",
+   "lastSeen": "2026-12-07T19:42:39.431Z",
    "duplicate": false
   }
  ]
