@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:35:03.593Z",
+ "updatedAt": "2026-12-09T21:09:07.783Z",
  "sources": [
   {
    "name": "Altrecht",
@@ -39,9 +39,9 @@
   },
   {
    "name": "Kind & meer",
-   "candidates": 1,
-   "jobs": 1,
-   "error": null
+   "candidates": 0,
+   "jobs": 0,
+   "error": "fetch failed"
   },
   {
    "name": "YOEP",
@@ -81,7 +81,7 @@
   },
   {
    "name": "Zorgselect",
-   "candidates": 15,
+   "candidates": 14,
    "jobs": 0,
    "error": null
   }
@@ -104,7 +104,7 @@
    "score": 100,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -126,7 +126,7 @@
    "score": 95,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -190,7 +190,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -213,31 +213,8 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
-  },
-  {
-   "id": "https://caretochange.recruitee.com/o/dramatherapeut-2",
-   "url": "https://caretochange.recruitee.com/o/dramatherapeut-2",
-   "title": "Dramatherapeut",
-   "employer": "Care to Change",
-   "source": "Care to Change",
-   "role": "core",
-   "place": "Zeist",
-   "hours": {
-    "min": 24,
-    "max": 24
-   },
-   "deadline": null,
-   "audience": "onbekend",
-   "workplace": "overig",
-   "contract": "onbekend",
-   "score": 70,
-   "active": false,
-   "firstSeen": "2026-11-04T14:38:24.144Z",
-   "lastSeen": "2026-11-09T16:28:12.547Z",
-   "distanceKm": 8,
-   "duplicate": true
   },
   {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/psychomotorische-therapeut-jeugd-gezin/",
@@ -259,7 +236,7 @@
    "score": 65,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -304,7 +281,7 @@
    "score": 60,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -328,7 +305,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -351,7 +328,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -374,7 +351,7 @@
    "score": 50,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -442,7 +419,7 @@
    "score": 45,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "distanceKm": null,
    "duplicate": false
   },
@@ -466,7 +443,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -489,7 +466,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -512,7 +489,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -535,7 +512,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -559,52 +536,6 @@
    "duplicate": false
   },
   {
-   "id": "https://caretochange.recruitee.com/o/beeldend-therapeut-3",
-   "url": "https://caretochange.recruitee.com/o/beeldend-therapeut-3",
-   "title": "Beeldend Therapeut",
-   "employer": "Care to Change",
-   "source": "Care to Change",
-   "role": "related",
-   "place": "Zeist",
-   "hours": {
-    "min": 28,
-    "max": 32
-   },
-   "deadline": null,
-   "audience": "onbekend",
-   "workplace": "overig",
-   "contract": "onbekend",
-   "score": 35,
-   "active": false,
-   "firstSeen": "2026-11-03T10:21:14.605Z",
-   "lastSeen": "2026-11-09T16:28:12.547Z",
-   "distanceKm": 8,
-   "duplicate": false
-  },
-  {
-   "id": "https://caretochange.recruitee.com/o/psychomotorisch-therapeut-9",
-   "url": "https://caretochange.recruitee.com/o/psychomotorisch-therapeut-9",
-   "title": "Psychomotorisch therapeut",
-   "employer": "Care to Change",
-   "source": "Care to Change",
-   "role": "related",
-   "place": "Zeist",
-   "hours": {
-    "min": 28,
-    "max": 32
-   },
-   "deadline": null,
-   "audience": "onbekend",
-   "workplace": "overig",
-   "contract": "onbekend",
-   "score": 35,
-   "active": false,
-   "firstSeen": "2026-11-03T10:21:14.605Z",
-   "lastSeen": "2026-11-09T16:28:12.547Z",
-   "distanceKm": 8,
-   "duplicate": false
-  },
-  {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/beeldend-therapeut/",
    "url": "https://www.werkenbijaltrecht.nl/vacatures/beeldend-therapeut/",
    "title": "Beeldend Therapeut",
@@ -623,7 +554,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -646,7 +577,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "distanceKm": 16,
    "duplicate": false
   },
@@ -693,7 +624,7 @@
    "score": 30,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": true
   },
   {
@@ -715,7 +646,7 @@
    "score": 30,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -762,7 +693,7 @@
    "score": 25,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -785,7 +716,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -808,7 +739,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-12-04T14:55:08.779Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -831,7 +762,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-11-12T15:19:44.860Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -851,7 +782,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -871,7 +802,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-07T19:42:39.431Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -894,7 +825,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -940,7 +871,7 @@
    "score": 5,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -986,7 +917,7 @@
    "score": 0,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -1009,7 +940,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   },
   {
@@ -1032,7 +963,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-09T21:09:07.783Z",
    "duplicate": false
   }
  ]
