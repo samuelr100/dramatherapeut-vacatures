@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:09:07.783Z",
+ "updatedAt": "2026-12-10T22:52:42.684Z",
  "sources": [
   {
    "name": "Altrecht",
@@ -39,9 +39,9 @@
   },
   {
    "name": "Kind & meer",
-   "candidates": 0,
-   "jobs": 0,
-   "error": "fetch failed"
+   "candidates": 1,
+   "jobs": 1,
+   "error": null
   },
   {
    "name": "YOEP",
@@ -104,7 +104,7 @@
    "score": 100,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -126,7 +126,7 @@
    "score": 95,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -150,7 +150,7 @@
    "score": 90,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-08T18:35:03.593Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -190,7 +190,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -213,7 +213,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -236,7 +236,7 @@
    "score": 65,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -281,7 +281,7 @@
    "score": 60,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "distanceKm": 21,
    "duplicate": false
   },
@@ -305,7 +305,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -328,7 +328,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -351,7 +351,7 @@
    "score": 50,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -419,7 +419,7 @@
    "score": 45,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "distanceKm": null,
    "duplicate": false
   },
@@ -443,7 +443,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -466,7 +466,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -489,7 +489,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -512,7 +512,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -554,7 +554,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -577,7 +577,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "distanceKm": 16,
    "duplicate": false
   },
@@ -624,7 +624,7 @@
    "score": 30,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": true
   },
   {
@@ -646,7 +646,7 @@
    "score": 30,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "distanceKm": 8,
    "duplicate": false
   },
@@ -693,7 +693,7 @@
    "score": 25,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -716,7 +716,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -739,7 +739,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-12-04T14:55:08.779Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -762,7 +762,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-11-12T15:19:44.860Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -782,7 +782,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -802,7 +802,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-07T19:42:39.431Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -825,7 +825,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -871,7 +871,7 @@
    "score": 5,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -917,7 +917,7 @@
    "score": 0,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -940,7 +940,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   },
   {
@@ -963,7 +963,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-09T21:09:07.783Z",
+   "lastSeen": "2026-12-10T22:52:42.684Z",
    "duplicate": false
   }
  ]
